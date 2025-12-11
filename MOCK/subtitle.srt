@@ -1,0 +1,119 @@
+1
+00:00:00,500 --> 00:00:04,500
+Hi everyone, I'm Reibon. Let me show you something cool today.
+嗨大家好，我是 Reibon。今天带大家看一个很酷的东西。
+
+2
+00:00:05,000 --> 00:00:12,500
+As a foreign director new to Hollywood, language barriers and abstract client briefs are my absolute nightmare.
+作为一名刚刚来到好莱坞的外籍导演，语言障碍和抽象的甲方需求简直是我的噩梦。
+
+3
+00:00:13,000 --> 00:00:20,000
+Using the powerful native multimodality of Gemini 3 Pro, I built "Gemini Infinite" in Google AI Studio.
+利用 Gemini 3 Pro 强大的原生多模态能力，我在 Google AI Studio 中构建了 Gemini Infinite。
+
+4
+00:00:20,500 --> 00:00:25,000
+It is an infinite canvas workbench, and my intelligent creative team.
+它是一个无限展开的画布工作台，也是我的智能创意团队。
+
+5
+00:00:26,000 --> 00:00:32,000
+Let's look at a real scenario. My producer, Alex, just bombarded me with urgent requests.
+来看这个真实场景。我的制片人 Alex 刚刚发来了一堆“紧急”需求。
+
+6
+00:00:32,500 --> 00:00:36,500
+Look at all this English... My head is about to explode.
+看这满屏的英文……我头都要炸了。
+
+7
+00:00:37,000 --> 00:00:41,000
+Even worse, he wants this done in 10 minutes!
+更重要的是，他想让我十分钟就完成这些工作！
+
+8
+00:00:42,000 --> 00:00:48,000
+Here is the kicker. Alex sent three files: a messy text script, a reference video, and a voice note.
+重点来了。Alex 发了三个文件：一个写得乱七八糟的 TXT 剧本，一个参考视频，还有一段语音。
+
+9
+00:00:48,500 --> 00:00:54,000
+Look at this script... "Tofu keyboard," "Melting face." Plus all the typos.
+看看这个剧本——“豆腐做的键盘”、“融化的脸”……还有拼写错误。
+
+10
+00:00:54,500 --> 00:00:58,000
+Gemini's real-time translation broke the language barrier.
+Gemini 的实时翻译帮我搞定了语言问题。
+
+11
+00:00:58,200 --> 00:01:01,000
+But with abstract descriptions like this...
+但面对这种抽象描述……
+
+12
+00:01:01,500 --> 00:01:08,500
+Without Gemini 3 Pro's long context and reasoning capabilities, I would still be totally lost.
+如果没有 Gemini 3 Pro 的长上下文理解和推理能力，我根本不知道他在说什么。
+
+13
+00:01:09,000 --> 00:01:12,000
+Let's drag everything directly onto the Infinite Canvas.
+我们将所有文件直接拖入无限画布。
+
+14
+00:01:13,000 --> 00:01:19,000
+Look at this. Gemini didn't just read the slang, it "listened" to the client's voice note.
+看这里！Gemini 不仅读懂了那些口语化的烂梗，还“听”懂了客户的语音。
+
+15
+00:01:19,500 --> 00:01:27,000
+Combining that with the visual rhythm of the reference video, it realized the client wants a "Vaporwave" and "High Energy" style.
+结合参考样片的视觉节奏，它分析出客户想要的是“Vaporwave（蒸气波）”和“高能量”的风格。
+
+16
+00:01:27,500 --> 00:01:34,500
+This is the power of Native Multimodality. It processes vision, audio, and text simultaneously, just like a human.
+这就是原生多模态的威力，它像人类一样同时处理视觉、听觉和文本。
+
+17
+00:01:35,000 --> 00:01:38,500
+Based on this analysis, I asked it to generate a concept clip.
+基于这个分析，我让它生成风格样片。
+
+18
+00:01:40,000 --> 00:01:44,500
+Video pops up. Wow. Look at this salaryman surfing in space.
+(视频弹出) Wow，看看这个太空冲浪的上班族。
+
+19
+00:01:45,000 --> 00:01:49,500
+It perfectly captures that "chaotic yet expensive" vibe the client described.
+它完全捕捉到了客户描述的那种“混乱又昂贵”的感觉。
+
+20
+00:01:50,000 --> 00:01:56,000
+Let's quickly refine this in the Execution Workspace, and send it right back to the team chat.
+我们在执行工作区把这些内容简单加工一下，然后直接发回团队群聊……
+
+21
+00:01:57,000 --> 00:02:01,000
+Nice! The client loves it! We secured the deal.
+NICE！客户非常满意！我们拿下了这个项目。
+
+22
+00:02:01,500 --> 00:02:03,500
+This is Gemini Infinite.
+这就是 Gemini Infinite。
+
+23
+00:02:04,000 --> 00:02:11,000
+More than just a tool, it's a partner that understands complex intent and breaks language barriers to make anything possible.
+它不只是一个工具，而是一个能理解复杂意图、跨越语言障碍，帮你实现一切可能的伙伴。
+
+24
+00:02:11,500 --> 00:02:14,000
+I'm Reibon. Thanks for watching!
+我是 Reibon，谢谢大家！
